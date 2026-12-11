@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>١٢:١٢ لحبيبتي</title>
+<meta name="claude:search" content="صفحة رومانسية بمناسبة يوم ١٢/١٢ والساعة ١٢:١٢. ساعة كبيرة، ورسالة حب تنفتح بلمسة، وقلوب بتطير لما تلمسي الشاشة. خلفية سما بالليل فيها قمر ونجوم بتلمع وشهاب، بألوان بنفسجي غامق ووردي وذهبي وخط عربي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120a24;--ink:#fbe3ec;--rose:#f5a3c0;--gold:#f3d98b;--soft:#cdb8d6;--paper:rgba(40,22,58,.72);color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f0d1c;--ink:#fbe3ec;--rose:#f08fb0;--gold:#e9c46a;--soft:#c9a5bb;--paper:#2d1429;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1f0d1c;--ink:#fbe3ec;--rose:#f08fb0;--gold:#e9c46a;--soft:#c9a5bb;--paper:#2d1429;color-scheme:dark}
+*{box-sizing:inherit;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;min-height:100vh;overflow-x:hidden;
+background:linear-gradient(180deg,#0a0618 0%,#1d0f35 55%,#3a1840 100%) fixed}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.moon{position:absolute;top:calc(env(safe-area-inset-top,0px) + 2.5rem);left:8%;width:clamp(70px,18vw,120px);aspect-ratio:1;border-radius:50%;
+background:radial-gradient(circle at 35% 35%,#fffaf0,#f6e7c1 55%,#e3cf9c);box-shadow:0 0 50px 15px rgba(255,240,200,.35),0 0 120px 40px rgba(245,163,192,.15)}
+.moon::after{content:"";position:absolute;width:22%;height:22%;top:50%;left:55%;border-radius:50%;background:rgba(200,175,120,.35)}
+.star{position:absolute;background:#fff;border-radius:50%;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+.shoot{position:absolute;top:15%;right:-10%;width:120px;height:2px;background:linear-gradient(90deg,#fff,transparent);transform:rotate(-20deg);animation:sh 7s linear infinite;opacity:0}
+@keyframes sh{0%{opacity:0;transform:translate(0,0) rotate(-20deg)}3%{opacity:1}12%{opacity:0;transform:translate(-60vw,22vh) rotate(-20deg)}100%{opacity:0}}
+.letter{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(243,217,139,.25)}
+main{max-width:34rem;margin:auto;padding:3rem 1.25rem 4rem;text-align:center}
+.clock{font-family:"Aref Ruqaa",serif;font-weight:700;font-size:clamp(5rem,26vw,10rem);line-height:1;color:var(--rose);direction:ltr;
+text-shadow:0 0 40px color-mix(in srgb,var(--rose) 45%,transparent)}
+.clock span{color:var(--gold);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+h1{font-family:"Aref Ruqaa",serif;font-size:clamp(1.6rem,6vw,2.3rem);margin:.8rem 0 .4rem}
+.sub{color:var(--soft);font-size:1.05rem;line-height:1.8}
+#count{margin:2rem 0;font-size:1.1rem;color:var(--soft)}
+#count b{color:var(--gold);font-size:1.5rem;font-weight:500}
+.env{margin:2rem auto 0;background:none;border:2px solid var(--rose);color:var(--rose);font:inherit;font-size:1.15rem;
+padding:.9rem 2rem;border-radius:999px;cursor:pointer}
+.env:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.letter{display:none;margin-top:2rem;background:var(--paper);border-radius:1.25rem;padding:2rem 1.5rem;text-align:right;
+line-height:2.1;font-size:1.1rem;box-shadow:0 10px 40px color-mix(in srgb,var(--rose) 25%,transparent);animation:open .8s ease}
+.letter.on{display:block}
+.letter p+p{margin-top:1rem}
+.sign{font-family:"Aref Ruqaa",serif;font-size:1.6rem;color:var(--rose);text-align:left;margin-top:1.5rem}
+@keyframes open{from{opacity:0;transform:translateY(20px) scale(.96)}}
+.heart{position:fixed;pointer-events:none;font-size:1.6rem;animation:fly 2.4s ease-out forwards;z-index:5}
+@keyframes fly{to{transform:translateY(-60vh) rotate(25deg);opacity:0}}
+.music{display:none;margin:1.5rem auto 0;background:none;border:1px solid var(--gold);color:var(--gold);font:inherit;padding:.5rem 1.2rem;border-radius:999px;cursor:pointer}
+.music.ok{display:inline-block}
+.gate{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;cursor:pointer;background:linear-gradient(180deg,#0a0618,#3a1840);color:#fbe3ec;font-family:"Aref Ruqaa",serif;font-size:1.5rem;transition:opacity .9s}
+.gate .h{font-size:5rem;animation:beat 1.3s ease-in-out infinite}
+.gate.off{opacity:0;pointer-events:none}
+@keyframes beat{50%{transform:scale(1.2)}}
+.hint{margin-top:3rem;font-size:.9rem;color:var(--soft);opacity:.7}
+@media (prefers-reduced-motion:reduce){.clock span,.heart,.letter,.star,.shoot{animation:none}}
+</style>
+</head>
+<body>
+<div class="gate" id="gate" role="button" tabindex="0"><div class="h">💗</div><p>في حاجة ليكي… المسي القلب</p></div>
+<div class="sky" id="sky"><div class="moon"></div><div class="shoot"></div></div>
+<main>
+  <div class="clock">12<span>:</span>12</div>
+  <h1>لحبيبتي، في أحلى دقيقة في السنة</h1>
+  <p class="sub">اليوم ١٢ في الشهر ١٢، والساعة ١٢:١٢…<br>وأنا بتمنى أمنية واحدة بس: إنك تفضلي جنبي.</p>
+  <button class="env" id="open">افتحي الرسالة 💌</button>
+  <div class="letter" id="letter">
+    <p>حبيبتي،</p>
+    <p>النهارده يوم مميز، ومش عايزه يعدّي زي أي يوم… عايز أخليه أحلى بوجودي معاكي وجنبك.</p>
+    <p>اطمني… أنا معاكي، وسندك، وضهرك طول العمر.</p>
+    <p>وعمري ما هحب حد قدك.</p>
+    <p>ربنا يخليكي ليا يا عمري.</p>
+    <p class="sign">بحبك لآخر العمر ❤</p>
+  </div>
+  <audio id="song" src="song.mp3" loop preload="auto"></audio>
+  <div><button class="music" id="mus">🎵 شغّلي الأغنية</button></div>
+  <p class="hint">المسي أي مكان في الشاشة ✨</p>
+</main>
+<script>
+const c=null;
+function tick(){
+  const n=new Date();let t=new Date(n.getFullYear(),11,12,12,12,0);
+  if(n.getMonth()===11&&n.getDate()===12&&n.getHours()===12&&n.getMinutes()===12){c.innerHTML='<b>دلوقتي! اتمني أمنية 🌙</b>';return}
+  if(n>t)t=new Date(n.getFullYear()+1,11,12,12,12,0);
+  let s=Math.floor((t-n)/1000),d=Math.floor(s/86400);s%=86400;
+  const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
+  c.innerHTML='فاضل على لحظتنا: <b>'+(d?d+' يوم ':'')+h+' ساعة '+m+' دقيقة '+x+' ثانية</b>';
+}
+const sky=document.getElementById('sky');
+for(let i=0;i<90;i++){const s=document.createElement('i');s.className='star';const z=Math.random()*2.2+.6;
+s.style.cssText='width:'+z+'px;height:'+z+'px;top:'+Math.random()*100+'%;left:'+Math.random()*100+'%;animation-delay:'+Math.random()*3+'s';sky.appendChild(s)}
+const hearts=['❤','💕','💗','🌹','✨'];
+function burst(x,y,k){for(let i=0;i<k;i++){const h=document.createElement('span');h.className='heart';
+h.textContent=hearts[Math.floor(Math.random()*hearts.length)];
+h.style.left=(x+(Math.random()-.5)*80)+'px';h.style.top=(y+(Math.random()-.5)*40)+'px';
+h.style.animationDelay=(Math.random()*.3)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),3000)}}
+document.addEventListener('pointerdown',e=>burst(e.clientX,e.clientY,5));
+const au=document.getElementById('song'),mus=document.getElementById('mus');
+au.addEventListener('canplay',()=>mus.classList.add('ok'));
+let started=false;
+function go(e){if(started||(e&&e.target===mus))return;au.play().then(()=>{started=true;sync()}).catch(()=>{})}
+go();addEventListener('pointerdown',go);addEventListener('keydown',go);
+const gate=document.getElementById('gate');
+function enter(){gate.classList.add('off');go()}
+gate.addEventListener('click',enter);gate.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')enter()});
+function sync(){mus.textContent=au.paused?'🎵 شغّلي الأغنية':'⏸ وقّفي الأغنية'}
+mus.addEventListener('click',()=>{au.paused?au.play().catch(()=>{}):au.pause();sync()});
+document.getElementById('open').addEventListener('click',e=>{
+  if(au.readyState>2){au.play().then(sync).catch(()=>{})}
+  document.getElementById('letter').classList.add('on');e.target.style.display='none';
+  burst(innerWidth/2,innerHeight/2,18);
+});
+</script>
+</body>
+</html>
